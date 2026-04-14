@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Find a Job – Work Connect</title>
+  <meta name="description" content="Register as a hospitality worker on Work Connect and get matched with hotels hiring near you." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <header class="header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">
+        <span class="logo-icon">⚡</span>
+        <span class="logo-text">Work Connect</span>
+      </a>
+      <a href="index.html" class="admin-link">← Home</a>
+    </div>
+  </header>
+
+  <div class="container form-page">
+    <a href="index.html" class="back-link">← Back to Home</a>
+
+    <div class="form-page-header">
+      <div class="form-page-icon">👤</div>
+      <h1>Find Your Next Job</h1>
+      <p>Fill in your details and we'll connect you with the right employer quickly.</p>
+    </div>
+
+    <div class="form-card">
+      <form id="workerForm" novalidate>
+
+        <div class="form-section-title">Personal Information</div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="w-name">Full Name <span class="req">*</span></label>
+            <input type="text" id="w-name" placeholder="e.g. Rajan Kumar" />
+          </div>
+          <div class="form-group">
+            <label for="w-phone">Phone Number <span class="req">*</span></label>
+            <input type="tel" id="w-phone" placeholder="e.g. 9876543210" inputmode="numeric" />
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="w-location">Location / City <span class="req">*</span></label>
+          <input type="text" id="w-location" placeholder="e.g. Bangalore, Mysore, Chennai" />
+        </div>
+
+        <div class="form-section-title">Work Details</div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="w-role">Role <span class="req">*</span></label>
+            <select id="w-role">
+              <option value="">Select your role</option>
+              <option>Cook</option>
+              <option>Captain</option>
+              <option>Helper</option>
+              <option>Cleaner</option>
+              <option>Billing / Cashier</option>
+              <option>Steward / Waiter</option>
+              <option>Manager</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="w-exp">Years of Experience <span class="req">*</span></label>
+            <select id="w-exp">
+              <option value="">Select experience</option>
+              <option>Fresher (0 years)</option>
+              <option>1 Year</option>
+              <option>2 Years</option>
+              <option>3–5 Years</option>
+              <option>5+ Years</option>
+              <option>10+ Years</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label>Skills / Specialisations</label>
+          <div class="skills-grid" id="skills-grid"></div>
+        </div>
+
+        <div class="form-section-title">Previous Employment</div>
+
+        <div class="form-group">
+          <label for="w-prev">Previous Workplace</label>
+          <input type="text" id="w-prev" placeholder="e.g. Hotel Saravana Bhavan, Chennai" />
+        </div>
+
+        <div class="form-group">
+          <label for="w-reason">Reason for Leaving Last Job</label>
+          <textarea id="w-reason" placeholder="Brief reason (optional)..."></textarea>
+        </div>
+
+        <div class="form-section-title">Availability & Preferences</div>
+
+        <div class="form-group">
+          <label>Availability <span class="req">*</span></label>
+          <div class="radio-group">
+            <input type="radio" class="radio-option" id="avail-1" name="availability" value="Immediate" />
+            <label class="radio-label" for="avail-1">⚡ Immediate</label>
+            <input type="radio" class="radio-option" id="avail-2" name="availability" value="Few Days" />
+            <label class="radio-label" for="avail-2">📅 Few Days</label>
+            <input type="radio" class="radio-option" id="avail-3" name="availability" value="1 Week" />
+            <label class="radio-label" for="avail-3">🗓️ 1 Week</label>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label>Preferred Shift</label>
+          <div class="radio-group">
+            <input type="radio" class="radio-option" id="shift-1" name="shift" value="Morning" />
+            <label class="radio-label" for="shift-1">🌅 Morning</label>
+            <input type="radio" class="radio-option" id="shift-2" name="shift" value="Full Day" />
+            <label class="radio-label" for="shift-2">☀️ Full Day</label>
+            <input type="radio" class="radio-option" id="shift-3" name="shift" value="Night" />
+            <label class="radio-label" for="shift-3">🌙 Night</label>
+          </div>
+        </div>
+
+        <div class="form-section-title">Reference (Optional)</div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="w-ref-name">Reference Name</label>
+            <input type="text" id="w-ref-name" placeholder="Contact person name" />
+          </div>
+          <div class="form-group">
+            <label for="w-ref-phone">Reference Phone</label>
+            <input type="tel" id="w-ref-phone" placeholder="Phone number" inputmode="numeric" />
+          </div>
+        </div>
+
+        <button type="submit" class="btn-submit" id="worker-submit">Submit My Profile →</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Success Overlay -->
+  <div class="success-overlay" id="successOverlay">
+    <div class="success-box">
+      <div class="success-icon">✅</div>
+      <h2>You're Registered!</h2>
+      <p>Your profile has been submitted. Our team will contact you within 24 hours.</p>
+      <a href="https://wa.me/919999999999?text=Hi, I just registered on Work Connect as a worker."
+         class="wa-link" target="_blank" style="display:inline-flex;justify-content:center;">
+        <svg width="17" height="17" fill="white" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+        Message us on WhatsApp
+      </a>
+      <a href="index.html" class="btn btn-secondary btn-full" style="margin-top:10px;display:flex;justify-content:center;">Back to Home</a>
+    </div>
+  </div>
+
+  <div class="toast" id="toast"></div>
+
+  <!-- Floating WhatsApp Button -->
+  <a href="https://wa.me/919999999999?text=Hi, I need help with Work Connect"
+     class="whatsapp-float" target="_blank" title="Chat on WhatsApp">
+    <svg width="28" height="28" fill="white" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+  </a>
+
+  <!-- Supabase via CDN (UMD — works with file://) -->
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.js"></script>
+  <script src="js/config.js"></script>
+  <script src="js/worker.js"></script>
+</body>
+</html>
